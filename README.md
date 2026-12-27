@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://muhdmuaz.web.app"><img src="./orbit/link-website.svg" height="38" alt="Website"></a>
+  <a href="https://muaz.tech"><img src="./orbit/link-website.svg" height="38" alt="Website"></a>
   <a href="https://www.linkedin.com/in/muhd-muaz88"><img src="./orbit/link-linkedin.svg" height="38" alt="LinkedIn"></a>
   <a href="https://www.youtube.com/@iZoMitsui88"><img src="./orbit/link-youtube.svg" height="38" alt="YouTube"></a>
 </p>

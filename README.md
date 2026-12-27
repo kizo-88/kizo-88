@@ -1,53 +1,50 @@
-<h2 align="left">“Coding: Building the Future, One Byte at a Time.”</h2>
+<p>
+  <picture>
+    <source media="(max-width: 600px)" srcset="./orbit/profile-mobile.svg">
+    <img src="./orbit/profile.svg" width="100%" alt="K4120 Dev. Executive, System Developer at UMPSA Holdings. Languages: TypeScript, JavaScript, HTML, CSS, SCSS, PHP, Blade, Vue, Astro, Dart, Swift, Java, C++, Rust, Go, Python, Jupyter, SQL, PL/pgSQL, Prisma, MQL5, Pine Script, Shell, PowerShell, Batch, Dockerfile, CMake, Makefile. Project types: AI agents &amp; LLM apps; Machine learning; Security &amp; OSINT tools; Market scanners &amp; trading; Online stores &amp; payments; Business &amp; ERP systems; APIs, bots &amp; notifications; Automation &amp; system scripts; Dashboards &amp; admin panels; Mobile apps; Booking platforms; Inventory &amp; asset tracking; Fleet &amp; travel systems; Web3 apps; Licensing &amp; permit systems; Learning &amp; training portals; Document &amp; content tools; Live games; Company &amp; landing sites; Utilities &amp; console apps.">
+  </picture>
+</p>
 
-###
+<p>
+  <picture>
+    <source media="(max-width: 600px)" srcset="./orbit/contributions-mobile.svg">
+    <img src="./orbit/contributions.svg" width="100%" alt="Animated graph of all GitHub contributions, by month and year">
+  </picture>
+</p>
 
+<p align="center">
+  <a href="https://muhdmuaz.web.app"><img src="./orbit/link-website.svg" height="38" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/muhd-muaz88"><img src="./orbit/link-linkedin.svg" height="38" alt="LinkedIn"></a>
+  <a href="https://www.youtube.com/@iZoMitsui88"><img src="./orbit/link-youtube.svg" height="38" alt="YouTube"></a>
+</p>
 
+<details>
+<summary>Read as text</summary>
 
-###
+**K4120 Dev**, Executive, System Developer at UMPSA Holdings
 
-<!-- Tech Stack Section -->
-<h3 align="left">Tools & Technologies:</h3>
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="30" alt="firebase logo" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="linux logo" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/codepen/codepen-original.svg" height="30" alt="codepen logo" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/codeigniter/codeigniter-plain.svg" height="30" alt="codeigniter logo" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="30" alt="androidstudio logo" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="30" alt="figma logo" />
-</div>
+| Area | Languages |
+|:--|:--|
+| **Web** | TypeScript, JavaScript, HTML, CSS, SCSS, PHP, Blade, Vue, Astro |
+| **Mobile** | Dart, Swift, Java |
+| **Systems** | C++, Rust, Go |
+| **Data** | Python, Jupyter, SQL, PL/pgSQL, Prisma |
+| **Trading** | MQL5, Pine Script |
+| **Automation** | Shell, PowerShell, Batch, Dockerfile, CMake, Makefile |
 
-###
+| Project types | |
+|:--|:--|
+| AI agents & LLM apps | Machine learning |
+| Security & OSINT tools | Market scanners & trading |
+| Online stores & payments | Business & ERP systems |
+| APIs, bots & notifications | Automation & system scripts |
+| Dashboards & admin panels | Mobile apps |
+| Booking platforms | Inventory & asset tracking |
+| Fleet & travel systems | Web3 apps |
+| Licensing & permit systems | Learning & training portals |
+| Document & content tools | Live games |
+| Company & landing sites | Utilities & console apps |
 
-<!-- Social Connect Section -->
-<h3 align="left">Connect with me:</h3>
-<div align="left">
-  <a href="https://www.youtube.com/@iZoMitsui88" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&style=for-the-badge" height="35" alt="youtube logo" />
-  </a> &nbsp;
-  <a href="https://www.linkedin.com/in/muhd-muaz88" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="35" alt="linkedin logo" />
-  </a>
-</div>
+Tools: React, Node.js, Firebase, CodeIgniter, Linux, Android Studio, Figma, CodePen, C#
 
-###
-
-
-<!-- Updated Snake Game Animation -->
-<h3 align="left">My Contribution Snake:</h3>
-<div align="left">
-  <img src="https://raw.githubusercontent.com/kizo-88/kizo-88/output/github-contribution-grid-snake.svg" alt="Snake animation" width="100%" />
-</div>
-
-<!-- Featured Character GIF Center Stage -->
-<div align="center">
-  <img height="180" src="https://www.gifcen.com/wp-content/uploads/2022/06/anime-girl-gif-6.gif" alt="anime character" />
-</div>
+</details>
